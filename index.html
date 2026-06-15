@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Allan Kasyuma Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Allan Kasyuma</div>
+
+        <div class="nav-links">
+          <a href="#home" class="active">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+          <a href="#" class="hire-btn">Hire Me</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="profile-wrapper">
+        <img src="images/Allan.png" alt="Profile" class="profile-pic">
+        </div>
+        <h2>Hi, I'm <strong>Allan Kasyuma</strong></h2>
+        <h1>Web Developer</h1>
+
+        <p>Creating modern and responsive websites</p>
+
+        <a href="#projects" class="hero-btn">View My Work</a>
+      </div>
+    </div>
+
+    <svg class="wave" xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 1440 320">
+      <path fill="#f7f5fa" fill-opacity="1"
+        d="M0,256L80,256C160,256,320,256,480,245.3C640,235,800,213,960,218.7C1120,224,1280,256,1360,272L1440,288L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z"></path>
+    </svg>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+
+      <p>
+        I'm a full-stack developer with a passion for building sleek
+        efficient web applications.
+        <br>
+        Experienced in both front-end and backend development.
+      </p>
+
+      <a href="#" class="cv-btn">Download CV</a>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+
+      <h2 class="section-title">My Projects</h2>
+
+      <div class="projects-grid">
+
+        <!-- CARD 1 -->
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000&auto=format&fit=crop" alt="">
+
+          <div class="project-content">
+            <h3>E-Commerce Site</h3>
+            <p>Online store built with React & Node.js</p>
+
+            <div class="project-buttons">
+              <a href="#" class="live-btn">Live Demo</a>
+              <a href="#" class="github-btn">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1000&auto=format&fit=crop" alt="">
+
+          <div class="project-content">
+            <h3>Portfolio Website</h3>
+            <p>Responsive site built with HTML, CSS & JavaScript</p>
+
+            <div class="project-buttons">
+              <a href="#" class="live-btn">Live Demo</a>
+              <a href="#" class="github-btn">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=1000&auto=format&fit=crop" alt="">
+
+          <div class="project-content">
+            <h3>Task Manager App</h3>
+            <p>To-do app using Vue.js & Firebase</p>
+
+            <div class="project-buttons">
+              <a href="#" class="live-btn">Live Demo</a>
+              <a href="#" class="github-btn">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="container">
+
+      <h2 class="section-title">My Skills</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill">
+          <i class="fa-brands fa-html5" style="color:#f36d85;"></i>
+          <h4>HTML</h4>
+
+          <div class="skill-bar">
+            <div class="skill-progress html"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <i class="fa-brands fa-css3-alt" style="color:#08a6ae;"></i>
+          <h4>CSS</h4>
+
+          <div class="skill-bar">
+            <div class="skill-progress css"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <i class="fa-brands fa-js" style="color:#f7a045;"></i>
+          <h4>JavaScript</h4>
+
+          <div class="skill-bar">
+            <div class="skill-progress js"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <i class="fa-brands fa-react" style="color:#00b5c6;"></i>
+          <h4>React</h4>
+
+          <div class="skill-bar">
+            <div class="skill-progress react"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+
+      <div class="contact-wrapper">
+
+        <!-- FORM -->
+        <div class="contact-box">
+          <h3>Contact Me</h3>
+
+          <form class="contact-form" id="contactForm">
+
+            <input type="text" placeholder="Name" required>
+
+            <input type="email" placeholder="Email" required>
+
+            <textarea placeholder="Message" required></textarea>
+
+            <button type="submit" class="send-btn">
+              Send Message
+            </button>
+
+          </form>
+        </div>
+
+        <!-- CONNECT -->
+        <div class="connect-box">
+          <h3>Let's Connect</h3>
+
+          <div class="connect-item">
+            <i class="fa-solid fa-circle-info"></i>
+            <span>/allan-kasyuma</span>
+          </div>
+
+          <div class="connect-item">
+            <i class="fa-brands fa-twitter"></i>
+            <span>@allan-dev</span>
+          </div>
+
+          <div class="connect-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>kasyumallan@gmail.com</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Allan Kasyuma • All Rights Reserved.
+  </footer>
+
+  
+  <script src="script.js"></script>
+
+</body>
+</html>
