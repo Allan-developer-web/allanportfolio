@@ -4,6 +4,9 @@
       box-sizing:border-box;
       scroll-behavior:smooth;
     }
+    html, body{
+  overflow-x:hidden;
+   }
 
     body{
       font-family:'Poppins',sans-serif;
@@ -586,5 +589,219 @@
   to{
     transform:scale(12);
     opacity:0;
+  }
+}
+
+/* MOBILE NAVIGATION */
+
+@media(max-width:768px){
+
+  nav{
+    flex-direction:column;
+    gap:20px;
+    padding:20px 0;
+    height:auto;
+  }
+
+  .logo{
+    font-size:2rem;
+  }
+
+  .nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+  }
+
+  .nav-links a{
+    font-size:0.95rem;
+  }
+
+  .hire-btn{
+    padding:10px 20px;
+  }
+}
+
+/* HERO RESPONSIVE */
+
+@media(max-width:992px){
+
+  .hero{
+    text-align:center;
+
+    background-position:center right;
+  }
+
+  .hero-content{
+    width:100%;
+  }
+
+  .hero h1{
+    font-size:3.5rem;
+  }
+
+  .hero h2{
+    font-size:2.2rem;
+  }
+
+  .hero p{
+    font-size:1.2rem;
+  }
+}
+
+@media(max-width:768px){
+
+  .hero{
+    padding-top:160px;
+    min-height:100vh;
+  }
+
+  .hero h1{
+    font-size:2.8rem;
+  }
+
+  .hero h2{
+    font-size:1.8rem;
+  }
+
+  .hero p{
+    font-size:1rem;
+  }
+
+  .hero-btn{
+    padding:15px 30px;
+    font-size:1rem;
+  }
+}
+
+@media(max-width:480px){
+
+  .hero h1{
+    font-size:2.2rem;
+  }
+
+  .hero h2{
+    font-size:1.5rem;
+  }
+
+  .hero p{
+    font-size:0.95rem;
+  }
+}
+/* PROFILE IMAGE RESPONSIVE */
+
+@media(max-width:768px){
+
+  .profile-wrapper{
+    width:140px;
+    height:140px;
+  }
+
+  .profile-wrapper::before{
+    width:140px;
+    height:140px;
+  }
+
+  .profile-pic{
+    width:120px;
+    height:120px;
+  }
+}
+
+@media(max-width:480px){
+
+  .profile-wrapper{
+    width:120px;
+    height:120px;
+  }
+
+  .profile-wrapper::before{
+    width:120px;
+    height:120px;
+  }
+
+  .profile-pic{
+    width:100px;
+    height:100px;
+  }
+}
+/* SECTIONS */
+
+@media(max-width:768px){
+
+  section{
+    padding:60px 0;
+  }
+
+  .section-title{
+    font-size:2.2rem;
+  }
+
+  .about p{
+    font-size:1rem;
+    line-height:1.8;
+  }
+}
+/* PROJECTS */
+
+@media(max-width:768px){
+
+  .projects-grid{
+    grid-template-columns:1fr;
+  }
+
+  .project-content h3{
+    font-size:1.5rem;
+  }
+}
+/* SKILLS */
+
+@media(max-width:768px){
+
+  .skills-grid{
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+  }
+
+  .skill h4{
+    font-size:1.4rem;
+  }
+}
+
+@media(max-width:480px){
+
+  .skills-grid{
+    grid-template-columns:1fr;
+  }
+}
+/* CONTACT */
+
+@media(max-width:768px){
+
+  .contact-wrapper{
+    grid-template-columns:1fr;
+  }
+
+  .contact-box,
+  .connect-box{
+    padding:25px;
+  }
+
+  .contact-box h3,
+  .connect-box h3{
+    font-size:2rem;
+  }
+}
+
+.typing{
+  border-right:4px solid white;
+  padding-right:5px;
+
+  animation:blink 0.7s infinite;
+}
+
+@keyframes blink{
+  50%{
+    border-color:transparent;
   }
 }
